@@ -4,7 +4,7 @@ We developed a projection-based interactive installation exploring how we can us
 
 ## Contributers 
 
-Coco Cai and Jocelyn Eddy
+Coco Cai and Jocelyn Eddy <br>
 2nd Year Creative Computing BSc Students
 
 ## Instructions
