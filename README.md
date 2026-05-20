@@ -19,7 +19,15 @@ This project is based on touch designer. Install it via the link below:
 
 [Touch Designer](https://derivative.ca/community-post/2025-official-update/73153)
 
+Then download the .toe files in the repository and open them in the software.
 
+Additionally the Arduino IDE needs to be installed to run the code for the XIAO-nRF52840. 
+
+[Arduino](https://www.arduino.cc/en/software/)
+
+Once it is installed, go to the library manager and add ... 
+
+To connect the controller, plug the XIAO into your computer using a USB-C cable and run it on arduino but ensure the serial monitor is turned off. 
 
 ---
 
@@ -27,7 +35,9 @@ This project is based on touch designer. Install it via the link below:
 
 
 
-### Predicted Outcomes
+---
+
+## Predicted Outcomes
 
 | Movement              | Emotion  | Hibiscus                      | Hydrangea                                        | Sunflower                                         | Venus Fly Trap                          |
 | --------------------- | -------- | ----------------------------- | ------------------------------------------------ | ------------------------------------------------- | --------------------------------------- |
