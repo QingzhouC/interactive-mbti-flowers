@@ -23,7 +23,7 @@ Additionally the Arduino IDE needs to be installed to run the code for the XIAO-
 
 [Arduino](https://www.arduino.cc/en/software/)
 
-Once it is installed, go to the library manager and add install ... libraries.
+Once it is installed, go to the library manager and add install the 'LSM6DS3.h' and 'Wire.h' libraries.
 
 To connect the controller, plug the XIAO into your computer using a USB-C cable and run it on arduino but ensure the serial monitor is turned off. 
 
@@ -46,11 +46,5 @@ To connect the controller, plug the XIAO into your computer using a USB-C cable 
 | Shakes                | Anxiety  | Petals fall off one by one    | Colour transitions between purple, pink and blue | Leaves shake back and forth                       | The fly traps open and close constantly |
 
 ---
-
-## Git Repository Structure
-
-
----
-
 
 
