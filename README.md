@@ -1,8 +1,6 @@
 # Interactive MBTI Flowers
 
-We developed a projection-based interactive installation exploring how we can use movement, colour, and responsive floral behaviours to communicate distinct digital personalities and emotional states. 
-
-
+We developed a projection-based interactive installation exploring how we can use movement, colour, and responsive floral behaviours to communicate distinct digital personalities and emotional states. Aiming to promote a kincentric perspective of nature and encourage the audience to treat the world around them with respect. 
 
 ---
 
@@ -25,7 +23,7 @@ Additionally the Arduino IDE needs to be installed to run the code for the XIAO-
 
 [Arduino](https://www.arduino.cc/en/software/)
 
-Once it is installed, go to the library manager and add ... 
+Once it is installed, go to the library manager and add install ... libraries.
 
 To connect the controller, plug the XIAO into your computer using a USB-C cable and run it on arduino but ensure the serial monitor is turned off. 
 
@@ -33,7 +31,8 @@ To connect the controller, plug the XIAO into your computer using a USB-C cable 
 
 ## User Instructions
 
-
+1. Ensure the controller is firmly held. 
+2. Based on the movements written in the next section, perform them to see different visual and emotional responses in the flowers. 
 
 ---
 
