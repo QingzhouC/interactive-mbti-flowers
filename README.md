@@ -23,7 +23,7 @@ Additionally the Arduino IDE needs to be installed to run the code for the XIAO-
 
 [Arduino](https://www.arduino.cc/en/software/)
 
-Once it is installed, go to the library manager and add install the 'LSM6DS3.h' and 'Wire.h' libraries.
+Once it is installed, go to the library manager and add install the 'LSM6DS3.h' and 'Wire.h' libraries. This step is crucial, otherwise the code will not run. 
 
 To connect the controller, plug the XIAO into your computer using a USB-C cable and run it on arduino but ensure the serial monitor is turned off. 
 
